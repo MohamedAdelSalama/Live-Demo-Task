@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palm Heights x H&M HOME</title>
+    <!-- Nunito Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <!-- Tailwind CDN with custom config -->
+    <script>
+        tailwind = {
+            theme: {
+                extend: {
+                    fontFamily: { nunito: ['"Nunito Sans"', 'sans-serif'] },
+                    colors: {
+                        brandDark: '#222222',
+                        textDark: '#333333'
+                    }
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white font-nunito text-textDark">
+    <!-- Header -->
+    <header class="    w-full mx-auto p-4 sm:p-6 md:p-8 flex flex-col gap-6 md:gap-8">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-6 sm:gap-10 md:gap-16">
+                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="40" viewBox="0 0 60 40" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M59.7887 2.43484C57.8927 10.3953 53.0493 35.4522 52.3074 39.3104C52.0919 40.4263 50.8935 39.9535 50.5805 39.517C49.1901 37.5739 47.6238 37.5435 47.7995 36.2511C48.671 29.8184 51.8083 13.6796 52.6261 9.87617C48.4537 18.516 44.1299 29.316 41.91 35.4397C41.4384 36.7399 40.5815 36.6446 40.0475 35.6932C39.2965 34.3567 37.8395 33.6745 37.5989 32.0952C36.836 27.0735 38.47 17.5025 38.6978 11.447C36.4275 18.0614 32.6152 30.904 30.9456 36.706C30.2553 39.1068 27.9636 38.715 28.5727 36.3751C31.1104 26.6377 36.5752 9.41637 38.9421 3.22295C39.4982 1.76815 40.9547 1.81804 42.1645 1.21536C44.3423 0.130494 45.4235 0.274755 45.447 1.37068C45.4777 2.79677 45.2688 4.6874 45.1199 6.06031C44.3116 13.5078 42.9586 19.5941 42.856 27.242C46.4153 17.9289 49.4016 11.4567 53.2441 3.48323C54.4656 0.946616 55.2436 1.41845 56.2459 0.967555C60.1528 -0.789405 60.2992 0.289815 59.7887 2.43484ZM24.1409 1.23231C25.4538 1.00522 27.5885 -0.160843 28.3265 0.0187134C29.0175 0.186737 28.9612 1.01063 28.5389 2.13573C27.2926 5.45528 25.5643 9.81687 23.588 14.9593C24.8305 14.8157 25.5043 14.7675 25.5043 14.7675C27.2879 14.5449 27.6201 15.446 27.1178 16.4054C26.7176 17.1702 26.236 16.6602 24.5669 19.1747C23.6267 20.5914 22.0913 20.9656 21.2386 21.1546C19.1842 26.6509 16.9831 32.7819 14.844 39.3165C14.5327 40.2679 13.6234 40.0594 13.3501 39.6728C12.3454 38.2549 11.6046 38.2081 10.8259 37.0614C10.7323 36.8757 10.549 36.6232 10.6593 36.1681C11.2316 33.803 12.7523 28.943 15.065 22.5446C12.1516 23.1829 8.99945 23.8688 7.69815 24.1745C6.1365 28.3462 4.61347 32.531 3.17048 36.6648C2.27518 39.2292 -0.0547327 38.7334 0.762854 36.3097C2.06532 32.4489 3.50296 28.4391 4.94455 24.5506C3.33078 24.3764 2.78472 23.2245 1.88267 22.2622C1.53437 21.8904 0.775185 21.9427 0.403153 21.4214C-0.265761 20.485 -0.198986 20.0692 1.34545 19.6188C3.36049 19.0307 5.38711 18.484 7.42407 17.979C10.0343 11.171 12.3931 5.33079 13.6507 2.21433C14.62 -0.186965 17.1185 0.0365982 16.1695 2.40542C14.2407 7.21977 12.2631 12.2212 10.311 17.2928C12.7181 16.7448 15.1389 16.2598 17.5709 15.8385C19.3537 11.2126 21.2262 6.62267 23.1874 2.07125C23.3247 1.75356 23.7242 1.30432 24.1409 1.23231ZM23.4075 23.5264C24.8719 21.7699 28.2697 23.329 26.551 26.0329C26.1369 26.6843 25.653 27.2995 25.1481 27.9231C25.3154 28.461 25.4961 29.0315 25.6769 29.5923C25.8294 29.4427 25.9856 29.2969 26.1453 29.1553C27.2165 28.2172 28.2393 29.1477 27.1804 30.7338C26.9377 31.0997 26.6818 31.4564 26.4131 31.8032C26.5471 32.1891 26.6664 32.5207 26.7614 32.7668C27.3088 34.1859 25.871 34.5415 25.4073 33.3662C25.367 33.2636 25.3247 33.1535 25.2812 33.0391C24.4073 33.8216 23.3966 34.3141 22.3163 33.9748C20.5392 33.4161 20.0871 30.8877 21.7463 28.9395C22.4119 28.1579 22.9129 27.6157 23.3314 27.1825C23.2288 26.8466 23.1305 26.5095 23.0364 26.1711C22.8209 25.3822 22.6264 24.463 23.4075 23.5264ZM24.0101 29.3442C23.8598 29.5393 23.7102 29.7372 23.5636 29.9405C22.6897 31.1532 23.2072 31.5848 23.8565 31.1836C24.0618 31.0567 24.266 30.9023 24.4675 30.7327C24.3124 30.2708 24.1599 29.8079 24.0101 29.3442ZM25.0192 25.4342C26.1011 24.1997 23.9622 23.6829 24.4547 25.5712C24.4822 25.6778 24.5166 25.803 24.5552 25.9407C24.7055 25.7832 24.8577 25.6183 25.0192 25.4342Z" fill="#CD2026"/>
+                  </svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="8" viewBox="0 0 16 8" fill="none">
+                    <path d="M16 0H0V1.2H16V0ZM16 6.8H0V8H16V6.8Z" fill="#333333"/>
+                  </svg>
+            </div>
+            <div class="flex items-center gap-3 sm:gap-4 md:gap-[17px]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M9.9535 10.8809C8.7344 11.863 7.1852 12.3403 5.62484 12.2144C4.06449 12.0886 2.61178 11.3692 1.5658 10.2044C0.519832 9.0396 -0.039778 7.5181 0.002202 5.95307C0.044182 4.38805 0.684552 2.8987 1.79147 1.79166C2.89838 0.684631 4.38757 0.0441918 5.95242 0.00220178C7.5173 -0.0397782 9.0387 0.519892 10.2033 1.56597C11.368 2.61206 12.0873 4.06494 12.2131 5.62545C12.3389 7.186 11.8617 8.7353 10.8797 9.9545L16 15.0737L15.0729 16L9.9535 10.8809ZM10.9225 6.1165C10.9225 7.3912 10.4162 8.6137 9.5149 9.5151C8.6136 10.4164 7.3913 10.9228 6.1167 10.9228C4.84213 10.9228 3.61976 10.4164 2.7185 9.5151C1.81724 8.6137 1.31092 7.3912 1.31092 6.1165C1.31092 4.84178 1.81724 3.61928 2.7185 2.71793C3.61976 1.81657 4.84213 1.31019 6.1167 1.31019C7.3913 1.31019 8.6136 1.81657 9.5149 2.71793C10.4162 3.61928 10.9225 4.84178 10.9225 6.1165Z" fill="#333333"/>
+                  </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="16" viewBox="0 0 18 16" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.7568 4.10811C12.7568 5.19765 12.3239 6.2426 11.5535 7.013C10.7831 7.7834 9.7382 8.2162 8.6486 8.2162C7.5591 8.2162 6.5142 7.7834 5.74378 7.013C4.97336 6.2426 4.54054 5.19765 4.54054 4.10811C4.54054 3.01857 4.97336 1.97366 5.74378 1.20324C6.5142 0.43282 7.5591 0 8.6486 0C9.7382 0 10.7831 0.43282 11.5535 1.20324C12.3239 1.97366 12.7568 3.01857 12.7568 4.10811ZM11.4595 4.10811C11.4595 4.85358 11.1633 5.56852 10.6362 6.0957C10.1091 6.6228 9.3941 6.9189 8.6486 6.9189C7.9032 6.9189 7.1882 6.6228 6.66111 6.0957C6.13398 5.56852 5.83784 4.85358 5.83784 4.10811C5.83784 3.36263 6.13398 2.64769 6.66111 2.12056C7.1882 1.59344 7.9032 1.2973 8.6486 1.2973C9.3941 1.2973 10.1091 1.59344 10.6362 2.12056C11.1633 2.64769 11.4595 3.36263 11.4595 4.10811ZM8.6486 9.5135C6.57557 9.5135 4.47395 9.7194 2.86789 10.3706C2.05924 10.6992 1.33968 11.155 0.82076 11.789C0.29232 12.4342 0 13.229 0 14.1691V16H1.2973V14.1691C1.2973 13.5178 1.49276 13.0154 1.82486 12.6106C2.16476 12.1955 2.67762 11.8486 3.35568 11.5728C4.72562 11.0166 6.62486 10.8108 8.6486 10.8108C10.6794 10.8108 12.5769 10.9959 13.9451 11.5416C14.6223 11.8115 15.1325 12.1557 15.4716 12.5725C15.8019 12.979 15.9991 13.4919 15.9991 14.1699L16 16H17.2973V14.1699C17.2973 13.2125 17.0076 12.4056 16.4783 11.7544C15.9576 11.1144 15.2363 10.6595 14.4251 10.336C12.8182 9.696 10.7148 9.5135 8.6486 9.5135Z" fill="#333333"/>
+                  </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M13.1008 5.43021C13.547 4.97881 14.078 4.62007 14.6634 4.37463C15.2487 4.12919 15.8768 4.00188 16.5115 4.00002C17.1462 3.99816 17.775 4.1218 18.3618 4.36382C18.9486 4.60583 19.4817 4.96146 19.9305 5.41024C20.3794 5.85901 20.7351 6.3921 20.9772 6.97882C21.2192 7.56555 21.343 8.19435 21.3412 8.82906C21.3394 9.46377 21.2122 10.0919 20.9668 10.6772C20.7215 11.2626 20.3628 11.7937 19.9115 12.24L12.1514 20L4.39141 12.2409C3.49677 11.3361 2.99659 10.114 3.00014 8.84156C3.00369 7.56915 3.51068 6.34986 4.41036 5.45006C5.31003 4.55027 6.52925 4.04311 7.80167 4.03939C9.07408 4.03567 10.2962 4.53569 11.2011 5.43021L12.1523 6.37866L13.1008 5.43021ZM18.9392 6.4025C18.2941 5.75751 17.4193 5.39517 16.5071 5.39517C15.5948 5.39517 14.72 5.75751 14.0749 6.4025L12.1551 8.32325L10.2307 6.40434C9.58567 5.75918 8.71076 5.39668 7.79845 5.3966C6.88614 5.39651 6.01116 5.75884 5.366 6.40388C4.72084 7.04892 4.35835 7.92383 4.35826 8.83613C4.35818 9.74844 4.72051 10.6234 5.36555 11.2686L12.1533 18.0536L18.9392 11.2677C19.2587 10.9482 19.5121 10.569 19.685 10.1516C19.858 9.73424 19.947 9.28687 19.947 8.83508C19.947 8.3833 19.858 7.93593 19.685 7.51854C19.5121 7.10116 19.2587 6.72192 18.9392 6.4025Z" fill="#333333"/>
+                  </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="16" viewBox="0 0 17 16" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8.4211 0C7.4358 0 6.3697 0.22063 5.52674 0.71832C4.66779 1.22442 4 2.05389 4 3.21937V4.21137H2.63242L0 4.21305V16H16.8421V4.21053H12.8421V3.26063C12.8421 2.08168 12.1827 1.24042 11.3213 0.72505C10.4775 0.21895 9.4097 0 8.4211 0ZM11.5789 5.47368V8.4211H12.8421V5.47368H15.5789V14.7368H1.26316V5.47537H4V8.4211H5.26316V5.47368H11.5789ZM11.5789 4.21053V3.26063C11.5789 2.62905 11.2514 2.15495 10.6728 1.80884C10.0749 1.45179 9.248 1.26316 8.4211 1.26316C7.5983 1.26316 6.7697 1.45179 6.1693 1.80547C5.58484 2.15074 5.26316 2.61558 5.26316 3.21937V4.21137L11.5789 4.21053Z" fill="#333333"/>
+                  </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M5.74947 6.58342C5.74947 6.58342 8.24947 9.50008 11.9995 9.50008C15.7495 9.50008 18.2495 6.58342 18.2495 6.58342M5.74947 17.4167C5.74947 17.4167 8.24947 14.5001 11.9995 14.5001C15.7495 14.5001 18.2495 17.4167 18.2495 17.4167M11.9995 3.66675V12.0001M11.9995 3.66675C9.69828 3.66675 7.8328 7.39771 7.8328 12.0001C7.8328 16.6025 9.69828 20.3334 11.9995 20.3334M11.9995 3.66675C14.3006 3.66675 16.1661 7.39771 16.1661 12.0001C16.1661 16.6025 14.3006 20.3334 11.9995 20.3334M11.9995 12.0001V20.3334M11.9995 12.0001H3.66614M11.9995 12.0001H20.3328M6.10691 6.10753C2.85255 9.36189 2.85255 14.6383 6.10691 17.8926C7.52188 19.3076 9.31908 20.1074 11.1661 20.2919C13.5672 20.5318 16.0526 19.732 17.892 17.8926C21.1464 14.6383 21.1464 9.36189 17.892 6.10753C16.0526 4.26812 13.5672 3.46837 11.1661 3.70827C9.31908 3.89281 7.52188 4.69256 6.10691 6.10753Z" stroke="#333333" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                <div class="hidden sm:flex items-center gap-1">
+                    <span class="text-black text-sm sm:text-base leading-[22px]">EN</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M16.6667 6.66675L10.0001 13.3334L3.33337 6.66675" stroke="#333333" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                </div>
+            </div>
+        </div>
+        <nav class="flex items-center gap-8 md:gap-20">
+            <div class="hidden md:flex items-center gap-[11.461px] px-[3px]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="245" height="20" viewBox="0 0 245 20" fill="none">
+                    <path d="M10.7735 5.73075C10.7735 2.57895 9.62742 1.14631 6.41831 1.14631H3.2092V10.3725H6.47562C9.51281 10.3725 10.7735 8.82526 10.7735 5.78806M7.2779 0.286728C11.1747 0.286728 13.7534 2.23512 13.7534 5.73075C13.7534 9.22639 11.1747 11.1748 7.22059 11.1748H3.1519V19.656H9.15527e-05V0.286728H7.2779Z" fill="#4B412A"/>
+                    <path d="M22.5211 12.4928H29.3404L26.0167 4.01159H25.8448L22.4637 12.4928H22.5211ZM29.6842 13.2951H22.2345L19.7131 19.656H18.5097L26.3032 0.286728H27.8505L35.5294 19.656H32.1484L29.6842 13.2951Z" fill="#4B412A"/>
+                    <path d="M56.3313 18.8537V19.656H43.151V0.286728H46.3029V18.8537H56.3313Z" fill="#4B412A"/>
+                    <path d="M67.8499 0.286728L73.122 15.6446H73.2939L78.6806 0.286728H82.5201V19.656H79.4256V2.00589H79.311L73.2366 19.1976H70.9444L65.1565 2.00589H65.0419V19.656H63.9531V0.286728H67.8499Z" fill="#4B412A"/>
+                    <path d="M115.184 10.0287H105.328V19.656H102.176V0.286728H105.328V9.22639H115.184V0.286728H118.336V19.656H115.184V10.0287Z" fill="#4B412A"/>
+                    <path d="M140.399 18.8537V19.656H127.448V0.286728H140.169V1.14631H130.599V9.05449H137.018V9.79945H130.599V18.8537H140.399Z" fill="#4B412A"/>
+                    <path d="M151.516 0.286728H148.364V19.656H151.516V0.286728Z" fill="#4B412A"/>
+                    <path d="M169.968 19.9425C163.894 19.9425 159.883 15.9884 159.883 9.97136C159.883 3.95428 164.524 0.000205994 170.484 0.000205994C176.444 0.000205994 175.011 0.630574 176.1 1.26093V2.46435C174.897 1.60477 173.292 0.859789 170.484 0.859789C165.9 0.859789 163.149 4.64195 163.149 9.97136C163.149 15.3008 165.384 19.083 170.083 19.083C174.782 19.083 172.776 18.8537 173.922 18.5099V11.2894H176.845V18.338C175.813 19.0829 172.776 19.9425 169.911 19.9425" fill="#4B412A"/>
+                    <path d="M198.334 10.0287H188.535V19.656H185.326V0.286728H188.535V9.22639H198.334V0.286728H201.486V19.656H198.334V10.0287Z" fill="#4B412A"/>
+                    <path d="M215.698 19.656V1.14631H209.223V0.286728H225.44V1.14631H218.793V19.656H215.698Z" fill="#4B412A"/>
+                    <path d="M232.259 17.3638C233.749 18.4526 235.64 19.083 237.474 19.083C240.397 19.083 242.116 17.8795 242.116 15.6446C242.116 13.4097 240.569 12.4355 237.646 11.2894C234.494 10.0287 232.317 8.93987 232.317 5.38692C232.317 1.83398 235.01 0.000205994 238.678 0.000205994C242.345 0.000205994 242.23 0.401355 243.319 1.03172V2.17783C242.001 1.31824 240.569 0.859789 238.678 0.859789C236.786 0.859789 234.723 2.06321 234.723 4.01159C234.723 5.95998 236.099 7.04879 238.62 8.02298C242.23 9.39831 244.523 10.5444 244.523 14.0974C244.523 17.6503 241.657 19.8852 237.474 19.8852C233.291 19.8852 233.405 19.3122 232.259 18.5672V17.3065V17.3638Z" fill="#4B412A"/>
+                  </svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10" fill="none">
+                    <path d="M4.69699 4.16667L0.628291 0.21257L0.284454 0.613716L4.35315 4.51049L0.284454 8.46458L0.628291 8.8084L4.69699 4.91163L8.76568 8.8084L9.10952 8.46458L5.04082 4.51049L9.10952 0.613716L8.76568 0.21257L4.69699 4.16667Z" fill="#4B412A"/>
+                    <path d="M4.69702 4.16651L0.57102 0.155121L0.169891 0.49894L4.29588 4.51033L0.169891 8.57902L0.57102 8.92286L4.69702 4.91147L8.82303 8.92286L9.22416 8.57902L5.09817 4.51033L9.22416 0.49894L8.82303 0.155121L4.69702 4.16651Z" stroke="#4B412A" stroke-width="0.229222"/>
+                  </svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="124" height="24" viewBox="0 0 124 24" fill="none">
+                    <path d="M53.8748 0.515771V10.8308H43.2733V0.515771H39.8922V22.693H43.2733V12.0915H53.8748V22.693H57.2558V0.515771H53.8748ZM71.0091 23.2087C77.1408 23.2087 81.7253 18.6816 81.7253 11.5757C81.7253 4.46985 77.0835 7.62939e-06 71.0091 7.62939e-06C64.9348 7.62939e-06 60.1784 4.52715 60.1784 11.5757C60.1784 18.6243 64.8775 23.2087 71.0091 23.2087ZM71.0091 22.0053C66.4247 22.0053 63.846 17.5928 63.846 11.5757C63.846 5.55865 66.482 1.14612 71.0091 1.14612C75.5363 1.14612 78.115 5.55865 78.115 11.5757C78.115 17.5928 75.5936 22.0053 71.0091 22.0053ZM102.126 0.515771L95.5932 17.0198L88.9458 0.515771H84.7625V22.693H86.3097V2.23494L94.1033 21.6615H95.364L103.272 2.0057V22.693H106.653V0.515771H102.241H102.126ZM113.874 21.375V12.0915H123.1V10.7735H113.874V1.77648H123.386V0.458462H110.435V22.6357H123.501V21.3177H113.816L113.874 21.375Z" fill="#4B412A"/>
+                    <path d="M24.9355 0.916882C26.2536 0.286521 26.8839 0.343834 26.8839 1.0315C26.8839 1.89108 26.7693 2.97988 26.712 3.78216C26.2536 8.13738 25.4513 11.6903 25.394 16.2175C27.5143 10.7734 29.2908 6.99126 31.5257 2.29221C32.2707 0.802267 32.7291 1.08881 33.3022 0.802281C35.5944 -0.229218 35.709 0.401143 35.4225 1.66186C34.2763 6.30361 31.4111 20.9738 31.0099 23.266C30.8953 23.8964 30.1503 23.6672 29.9784 23.3807C29.1762 22.2345 28.202 22.2345 28.3166 21.4896C28.8323 17.7074 30.6661 8.25199 31.1819 6.01707C28.7177 11.06 26.139 17.4209 24.8209 20.9738C24.5344 21.7188 24.0187 21.6615 23.7321 21.1457C23.2737 20.3435 22.4141 19.9423 22.2995 19.0254C21.8411 16.1029 22.8152 10.4869 22.9299 6.93396C21.6118 10.8307 19.3196 18.3378 18.3454 21.7188C17.9443 23.1514 16.5689 22.9222 16.9128 21.5469C18.4027 15.8163 21.6691 5.73055 23.0445 2.1203C23.3883 1.26072 24.2479 1.31802 24.9355 0.916882Z" fill="#4B412A"/>
+                    <path d="M16.7407 0.229123C16.2823 0.114512 15.0215 0.802168 14.2766 0.916779C14.0474 0.916779 13.8181 1.2033 13.7035 1.43253C12.4428 4.2978 11.354 6.99117 10.3798 9.51261C9.11908 9.74183 7.68644 10.0284 6.08188 10.3722C7.228 7.3923 8.43141 4.46973 9.57752 1.66176C10.1506 0.286428 8.66063 0.17181 8.08758 1.54714C7.34261 3.38092 5.96727 6.81926 4.42002 10.7733C3.27391 11.0599 2.0705 11.3464 0.809777 11.7475C-0.107111 12.034 -0.164417 12.2633 0.236722 12.779C0.465944 13.0656 0.924388 13.0656 1.09631 13.2948C1.61205 13.8678 1.95589 14.5555 2.93008 14.6128C2.0705 16.905 1.21091 19.2545 0.465941 21.4895C0.00749645 22.9221 1.38283 23.2086 1.89858 21.7187C2.75816 19.3119 3.67505 16.8477 4.59194 14.3836C5.33691 14.2117 7.228 13.8105 8.94716 13.4094C7.57183 17.1343 6.65494 19.9995 6.3111 21.3749C6.2538 21.6614 6.3111 21.776 6.42571 21.8906C6.88416 22.5783 7.3426 22.5783 7.91566 23.4379C8.08758 23.6671 8.60333 23.7817 8.77524 23.2086C10.036 19.3692 11.354 15.8162 12.5574 12.5498C13.0732 12.4352 13.99 12.206 14.5058 11.4037C15.48 9.91376 15.7665 10.2003 15.9957 9.79914C16.2823 9.22608 16.1103 8.71034 15.0215 8.82495C15.0215 8.82495 14.6204 8.82494 13.8754 8.93955C15.0215 5.90236 16.053 3.38091 16.798 1.43253C17.0272 0.802164 17.0845 0.286425 16.6834 0.171814" fill="#4B412A"/>
+                    <path d="M14.0473 18.4525C13.6462 18.6817 13.3596 18.4525 13.8754 17.7075L14.1619 17.3637C14.2765 17.6502 14.3338 17.8794 14.4485 18.1659L14.1046 18.4525H14.0473ZM14.6777 15.0714L14.3912 15.358V15.1287C14.0473 14.0399 15.308 14.3265 14.6777 15.0714ZM15.3653 17.249L15.0788 17.4783C14.9642 17.1344 14.8496 16.7906 14.7923 16.5041C15.0788 16.1602 15.3653 15.7591 15.5946 15.4153C16.6261 13.868 14.6204 12.9511 13.7608 13.9826C13.3023 14.5557 13.417 15.0714 13.5316 15.5299C13.5316 15.6445 13.6462 15.8737 13.7035 16.1029C13.4743 16.3322 13.1877 16.676 12.7866 17.1344C11.8124 18.2806 12.0989 19.7705 13.1304 20.057C13.7608 20.2289 14.3338 19.9424 14.8496 19.5413V19.7132C15.1934 20.4009 16.053 20.1716 15.7092 19.3694C15.6519 19.2547 15.5946 19.0255 15.48 18.7963C15.6519 18.5671 15.8238 18.3952 15.9384 18.1659C16.5688 17.249 15.9384 16.676 15.308 17.249" fill="#4B412A"/>
+                  </svg>
+            </div>
+            <ul class="hidden md:flex items-center gap-2 md:gap-3 lg:gap-4 text-black text-[13px] md:text-[14px] lg:text-[16px] flex-wrap lg:flex-nowrap">
+                <li class="p-1.5 md:p-2 whitespace-nowrap">INSPIRATION</li>
+                <li class="p-1.5 md:p-2 whitespace-nowrap">COLLECTION</li>
+                <li class="p-1.5 md:p-2 whitespace-nowrap">ABOUT</li>
+                <li class="p-1.5 md:p-2 whitespace-nowrap">STORES</li>
+                <li class="p-1.5 md:p-2 leading-tight md:leading-normal text-center md:text-left">TERMS AND<br class="md:block lg:hidden"> CONDITIONS</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="   w-full mx-auto relative">
+        <img class="w-full aspect-[2500/1550] object-cover" alt="hero" src="./7041_Pamela Panthera_16x9_new_1.png">
+        <div class="absolute left-4 sm:left-8 md:left-8 lg:left-12 xl:left-16 top-[18%] sm:top-[25%] md:top-[32%] lg:top-[38%] w-[calc(100%-2rem)] sm:w-[calc(100%-4rem)] md:w-[600px] lg:w-[684px] xl:w-[800px] flex flex-col gap-3 sm:gap-4 md:gap-5 max-w-[92%] sm:max-w-[85%] md:max-w-none">
+            <h1 class="text-white text-xl sm:text-3xl md:text-[36px] lg:text-4xl xl:text-[40px] leading-tight sm:leading-[32px] md:leading-[42px] lg:leading-[40px] font-bold uppercase pr-2 sm:pr-4 md:pr-0">You're invited! Inspired by paradise, crafted for your space.</h1>
+            <p class="text-white text-xs sm:text-[15px] md:text-base lg:text-[16px] leading-4 sm:leading-5 md:leading-6 font-semibold uppercase pr-2 sm:pr-4 md:pr-0 max-w-[88%] sm:max-w-[90%] md:max-w-none">Bring your holiday home with boutique hotel Palm Heights and H&M HOME. Launching 12 June.</p>
+            <a href="#" class="inline-flex items-center justify-center px-4 py-2 sm:px-6 sm:py-3 md:px-6 md:py-3 bg-[#222222] hover:bg-[#333333] transition-colors text-white text-xs sm:text-base md:text-[16px] font-semibold max-w-max mt-1 sm:mt-0">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- Secondary Banner with Text Box -->
+    <section class="     w-full mx-auto  relative">
+        <img class="w-full aspect-[2500/1550] object-cover" alt="banner-2" src="./7041_Pamela Panthera_16x9_new_2.png">
+        <div class="absolute bottom-0 right-0 w-full sm:w-[65%] md:w-[55%] lg:w-[50%] text-white">
+            <p class="bg-[#222222] p-4 sm:p-5 md:p-6 lg:p-8 text-[13px] sm:text-[16px] md:text-[20px] lg:text-[32px] leading-5 sm:leading-6 md:leading-7 lg:leading-[38px] font-semibold uppercase">Known for its elegant and vibrant 1970s aesthetics, the iconic Caribbean design hotel Palm Heights is the destination of choice for the international style set. And that's all thanks to its founder and creative director, Gabriella Khalil</p>
+        </div>
+    </section>
+
+    <!-- Product Carousel header -->
+    <section class="    w-full mx-auto mt-[88px] flex flex-col gap-4 items-center">
+       
+        <div class=" w-full flex items-center justify-between px-8">
+            <p class="text-[20px] leading-5 font-semibold text-brandDark">PALM HEIGHTS X H&M HOME</p>
+            <div class="flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L3 12M3 12L12 21M3 12H21" stroke="#010101" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L21 12M21 12L12 21M21 12H3" stroke="#010101" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+            </div>
+        </div>
+        <div class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[8px]">
+            <!-- Card 1 -->
+            <div class="w-full flex flex-col gap-4">
+                <div class="relative w-full aspect-[2/3]">
+                    <img class="absolute inset-0 w-full h-full object-cover" alt="prod1" src="./53bb530efac38f903900ebeafe33a80b005395c7.png">
+                    <div class="absolute left-0 bottom-4 bg-white p-2">
+                        <span class="text-textDark text-[14px] font-medium">AVAILABLE 12 JUNE</span>
+                    </div>
+                    <svg class="absolute right-2 top-2 w-6 h-6 z-10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M13.1008 5.43021C13.547 4.97881 14.078 4.62007 14.6634 4.37463C15.2487 4.12919 15.8768 4.00188 16.5115 4.00002C17.1462 3.99816 17.775 4.1218 18.3618 4.36382C18.9486 4.60583 19.4817 4.96146 19.9305 5.41024C20.3794 5.85901 20.7351 6.3921 20.9772 6.97882C21.2192 7.56555 21.343 8.19435 21.3412 8.82906C21.3394 9.46377 21.2122 10.0919 20.9668 10.6772C20.7215 11.2626 20.3628 11.7937 19.9115 12.24L12.1514 20L4.39141 12.2409C3.49677 11.3361 2.99659 10.114 3.00014 8.84156C3.00369 7.56915 3.51068 6.34986 4.41036 5.45006C5.31003 4.55027 6.52925 4.04311 7.80167 4.03939C9.07408 4.03567 10.2962 4.53569 11.2011 5.43021L12.1523 6.37866L13.1008 5.43021ZM18.9392 6.4025C18.2941 5.75751 17.4193 5.39517 16.5071 5.39517C15.5948 5.39517 14.72 5.75751 14.0749 6.4025L12.1551 8.32325L10.2307 6.40434C9.58567 5.75918 8.71076 5.39668 7.79845 5.3966C6.88614 5.39651 6.01116 5.75884 5.366 6.40388C4.72084 7.04892 4.35835 7.92383 4.35826 8.83613C4.35818 9.74844 4.72051 10.6234 5.36555 11.2686L12.1533 18.0536L18.9392 11.2677C19.2587 10.9482 19.5121 10.569 19.685 10.1516C19.858 9.73424 19.947 9.28687 19.947 8.83508C19.947 8.3833 19.858 7.93593 19.685 7.51854C19.5121 7.10116 19.2587 6.72192 18.9392 6.4025Z" fill="#333333"/>
+                    </svg>
+                </div>
+                <div class="px-4 text-[14px] text-textDark leading-[19px]">
+                    <p class="font-medium">LARGE SANDSTONE CANDLEHOLDER</p>
+                    <p class="font-bold">KWD 13.990</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="w-full flex flex-col gap-4">
+                <div class="relative w-full aspect-[2/3]">
+                    <img class="absolute inset-0 w-full h-full object-cover" alt="prod2" src="./53bb530efac38f903900ebeafe33a80b005395c7.png">
+                    <div class="absolute left-0 bottom-4 bg-white p-2">
+                        <span class="text-[14px] mb-2 leading-[19px] font-medium">AVAILABLE 12 JUNE</span></div>
+                        <svg class="absolute right-2 top-2 w-6 h-6 z-10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M13.1008 5.43021C13.547 4.97881 14.078 4.62007 14.6634 4.37463C15.2487 4.12919 15.8768 4.00188 16.5115 4.00002C17.1462 3.99816 17.775 4.1218 18.3618 4.36382C18.9486 4.60583 19.4817 4.96146 19.9305 5.41024C20.3794 5.85901 20.7351 6.3921 20.9772 6.97882C21.2192 7.56555 21.343 8.19435 21.3412 8.82906C21.3394 9.46377 21.2122 10.0919 20.9668 10.6772C20.7215 11.2626 20.3628 11.7937 19.9115 12.24L12.1514 20L4.39141 12.2409C3.49677 11.3361 2.99659 10.114 3.00014 8.84156C3.00369 7.56915 3.51068 6.34986 4.41036 5.45006C5.31003 4.55027 6.52925 4.04311 7.80167 4.03939C9.07408 4.03567 10.2962 4.53569 11.2011 5.43021L12.1523 6.37866L13.1008 5.43021ZM18.9392 6.4025C18.2941 5.75751 17.4193 5.39517 16.5071 5.39517C15.5948 5.39517 14.72 5.75751 14.0749 6.4025L12.1551 8.32325L10.2307 6.40434C9.58567 5.75918 8.71076 5.39668 7.79845 5.3966C6.88614 5.39651 6.01116 5.75884 5.366 6.40388C4.72084 7.04892 4.35835 7.92383 4.35826 8.83613C4.35818 9.74844 4.72051 10.6234 5.36555 11.2686L12.1533 18.0536L18.9392 11.2677C19.2587 10.9482 19.5121 10.569 19.685 10.1516C19.858 9.73424 19.947 9.28687 19.947 8.83508C19.947 8.3833 19.858 7.93593 19.685 7.51854C19.5121 7.10116 19.2587 6.72192 18.9392 6.4025Z" fill="#333333"/>
+                        </svg>
+                </div>
+                <div class="px-4 text-[14px] leading-[19px]">
+                    <p class="font-medium">REED DIFFUSER</p>
+                    <p class="font-bold">KWD 13.990</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="w-full flex flex-col gap-4">
+                <div class="relative w-full aspect-[2/3]">
+                    <img class="absolute inset-0 w-full h-full object-cover" alt="prod3" src="./7041_Pamela Panthera_2x3_new_2.png">
+                    <div class="absolute left-0 bottom-4 bg-white p-2">
+                        <span class="text-[14px] mb-2 leading-[19px] font-medium">AVAILABLE 12 JUNE</span>
+                    </div>
+                    <svg class="absolute right-2 top-2 w-6 h-6 z-10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M13.1008 5.43021C13.547 4.97881 14.078 4.62007 14.6634 4.37463C15.2487 4.12919 15.8768 4.00188 16.5115 4.00002C17.1462 3.99816 17.775 4.1218 18.3618 4.36382C18.9486 4.60583 19.4817 4.96146 19.9305 5.41024C20.3794 5.85901 20.7351 6.3921 20.9772 6.97882C21.2192 7.56555 21.343 8.19435 21.3412 8.82906C21.3394 9.46377 21.2122 10.0919 20.9668 10.6772C20.7215 11.2626 20.3628 11.7937 19.9115 12.24L12.1514 20L4.39141 12.2409C3.49677 11.3361 2.99659 10.114 3.00014 8.84156C3.00369 7.56915 3.51068 6.34986 4.41036 5.45006C5.31003 4.55027 6.52925 4.04311 7.80167 4.03939C9.07408 4.03567 10.2962 4.53569 11.2011 5.43021L12.1523 6.37866L13.1008 5.43021ZM18.9392 6.4025C18.2941 5.75751 17.4193 5.39517 16.5071 5.39517C15.5948 5.39517 14.72 5.75751 14.0749 6.4025L12.1551 8.32325L10.2307 6.40434C9.58567 5.75918 8.71076 5.39668 7.79845 5.3966C6.88614 5.39651 6.01116 5.75884 5.366 6.40388C4.72084 7.04892 4.35835 7.92383 4.35826 8.83613C4.35818 9.74844 4.72051 10.6234 5.36555 11.2686L12.1533 18.0536L18.9392 11.2677C19.2587 10.9482 19.5121 10.569 19.685 10.1516C19.858 9.73424 19.947 9.28687 19.947 8.83508C19.947 8.3833 19.858 7.93593 19.685 7.51854C19.5121 7.10116 19.2587 6.72192 18.9392 6.4025Z" fill="#333333"/>
+                    </svg>
+                </div>
+                <div class="px-4 text-[14px] leading-[19px]">
+                    <p class="font-medium">BOWL</p>
+                    <p class="font-bold">KWD 13.990</p>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="w-full flex flex-col gap-4">
+                <div class="relative w-full aspect-[2/3]">
+                    <img class="absolute inset-0 w-full h-full object-cover" alt="prod4" src="./169c00d71f1e476a9d0d9ea9f65eb6729ef72bd6.png">
+                    <div class="absolute left-0 bottom-4 bg-white p-2">
+                        <span class="text-[14px] mb-2 leading-[19px] font-medium">AVAILABLE 12 JUNE</span>
+                    </div>
+                    <svg class="absolute right-2 top-2 w-6 h-6 z-10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M13.1008 5.43021C13.547 4.97881 14.078 4.62007 14.6634 4.37463C15.2487 4.12919 15.8768 4.00188 16.5115 4.00002C17.1462 3.99816 17.775 4.1218 18.3618 4.36382C18.9486 4.60583 19.4817 4.96146 19.9305 5.41024C20.3794 5.85901 20.7351 6.3921 20.9772 6.97882C21.2192 7.56555 21.343 8.19435 21.3412 8.82906C21.3394 9.46377 21.2122 10.0919 20.9668 10.6772C20.7215 11.2626 20.3628 11.7937 19.9115 12.24L12.1514 20L4.39141 12.2409C3.49677 11.3361 2.99659 10.114 3.00014 8.84156C3.00369 7.56915 3.51068 6.34986 4.41036 5.45006C5.31003 4.55027 6.52925 4.04311 7.80167 4.03939C9.07408 4.03567 10.2962 4.53569 11.2011 5.43021L12.1523 6.37866L13.1008 5.43021ZM18.9392 6.4025C18.2941 5.75751 17.4193 5.39517 16.5071 5.39517C15.5948 5.39517 14.72 5.75751 14.0749 6.4025L12.1551 8.32325L10.2307 6.40434C9.58567 5.75918 8.71076 5.39668 7.79845 5.3966C6.88614 5.39651 6.01116 5.75884 5.366 6.40388C4.72084 7.04892 4.35835 7.92383 4.35826 8.83613C4.35818 9.74844 4.72051 10.6234 5.36555 11.2686L12.1533 18.0536L18.9392 11.2677C19.2587 10.9482 19.5121 10.569 19.685 10.1516C19.858 9.73424 19.947 9.28687 19.947 8.83508C19.947 8.3833 19.858 7.93593 19.685 7.51854C19.5121 7.10116 19.2587 6.72192 18.9392 6.4025Z" fill="#333333"/>
+                    </svg>
+                </div>
+                <div class="px-4 text-[14px] leading-[19px]">
+                    <p class="font-medium">2-PACK CUSHION COVERS</p>
+                    <p class="font-bold">KWD 13.990</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collage + text section -->
+    <section class="w-full mx-auto mt-[90px] relative flex flex-col gap-[8px] px-4 sm:px-6 md:px-0">
+        <div class="relative w-full h-auto md:h-[754px] bg-white">
+            <div class="md:absolute md:h-[421px] md:left-0 md:top-0 md:w-[410px] w-full h-[300px] sm:h-[421px] overflow-hidden m-0 p-0">
+                <img class="w-full h-full object-cover m-0 p-0 block" alt="polaroid-1" src="./7041_01_polaroid_frame.png">
+            </div>
+            <div class="md:absolute md:bottom-0 md:h-[568px] md:left-[calc(50%-24.5px)] md:translate-x-[-50%] md:w-[571px] w-full h-[300px] sm:h-[668px] overflow-hidden m-0 p-0">
+                <img class="w-full h-full object-cover m-0 p-0 block" alt="center-polaroid" src="./7041_28_polaroid_frame.png">
+            </div>
+            <div class="md:absolute md:bottom-0 md:h-[332px] md:left-0 md:w-[410px] w-full h-[300px] sm:h-[332px] overflow-hidden m-0 p-0">
+                <img class="w-full h-full object-cover m-0 p-0 block" alt="left-bottom" src="./bb8c7b750642e07dc95f3ed753743af95ea21e8b.png">
+            </div>
+            <div class="md:absolute md:bottom-0 md:h-[754px] md:right-0 md:w-[459px] w-full h-[400px] sm:h-[754px] overflow-hidden m-0 p-0">
+                <img class="w-full h-full object-cover m-0 p-0 block" alt="story" src="./7041_Pamela_IG_story1_9x16_tap2.png">
+            </div>
+            <div class="md:absolute md:left-[410px] md:top-0 md:w-[571px] md:h-[186px] p-3 sm:p-4 md:p-[8px] flex items-center justify-center m-0 w-full md:w-auto">
+                <p class="text-center text-sm sm:text-base md:text-[18px] leading-6 sm:leading-7 md:leading-[30px] font-semibold uppercase text-textDark max-w-full sm:max-w-[90%] md:max-w-[512px] m-0 px-2 sm:px-4 md:px-0">With a passion for design and hospitality, Khalil transformed her vision into a luxurious reality. Each piece of the Palm Heights x H&M HOME collection is crafted to bring the unique and intimate atmosphere of the resort into your home.</p>
+            </div>
+        </div>
+        <div class="w-full px-8 flex items-center justify-between py-0">
+            <span class="text-[16px] leading-5 font-semibold text-brandDark">PALM HEIGHTS X H&M HOME</span>
+            <a class="text-[16px] leading-5 font-semibold text-brandDark underline" href="#">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- Quote + image split -->
+    <section class="   w-full mx-auto mt-[88px] flex flex-col md:flex-row items-stretch">
+        <div class="flex-1 bg-[#222222] text-white p-6 sm:p-8 min-h-[420px] md:min-h-[723px] flex flex-col justify-between">
+            <p class="text-[32px] leading-[46px] font-semibold uppercase">“I love creating spaces that bring people together; it’s my favorite thing in the world.”</p>
+            <div class="text-[20px] leading-7 font-bold">
+                <p class="mb-0">Gabriella Khalil,</p>
+                <p>Founder and creative director of Palm Heights</p>
+            </div>
+        </div>
+        <div class="flex-1 aspect-[718/723] relative min-h-[320px]">
+            <img class="absolute inset-0 w-full h-full object-cover" alt="portrait" src="./FNP-7041-pamela-collab-FN-launch-2x3-3.png">
+        </div>
+    </section>
+
+    <!-- Lockup logo footer -->
+    <section class="w-[300px] sm:w-[420px] md:w-[566px] mx-auto mt-24 md:mt-[180px] mb-20 md:mb-[120px]">
+        <img class="w-full  object-contain" alt="lockup" src="./PAMELA_Collab_logo 1.png">
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full pb-8 pt-0 px-8">
+        <div class="flex flex-col md:flex-row gap-8 md:gap-[134px] items-start w-full">
+            <!-- SHOP Column -->
+            <div class="flex-1 flex flex-col gap-8 items-start min-w-0">
+                <div class="font-bold leading-[19px] text-[14px] text-brandDark w-full">
+                    <p class="leading-[19px]">SHOP</p>
+                </div>
+                <div class="flex flex-col font-normal gap-2 items-start leading-[19px] text-[14px] text-brandDark w-full">
+                    <p class="leading-[19px]">WOMEN</p>
+                    <p class="leading-[19px]">MEN</p>
+                    <p class="leading-[19px]">KIDS</p>
+                    <p class="leading-[19px]">HOME</p>
+                    <p class="leading-[19px]">BEAUTY</p>
+                </div>
+            </div>
+            <!-- CORPORATE INFO Column -->
+            <div class="flex flex-col gap-8 items-start">
+                <div class="font-bold leading-[19px] text-[14px] text-brandDark">
+                    <p class="leading-[19px] whitespace-nowrap">CORPORATE INFO</p>
+                </div>
+                <div class="flex flex-col font-normal gap-2 items-start leading-[19px] text-[14px] text-brandDark">
+                    <p class="leading-[19px] whitespace-nowrap">ABOUT H&M GROUP</p>
+                    <p class="leading-[19px] whitespace-nowrap">DELIVERY INFORMATION</p>
+                    <p class="leading-[19px] whitespace-nowrap">TERMS AND CONDITIONS OF SALE</p>
+                    <p class="leading-[19px] whitespace-nowrap">WEBSITE TERMS & CONDITIONS</p>
+                    <p class="leading-[19px] whitespace-nowrap">PRIVACY POLICY</p>
+                    <p class="leading-[19px] whitespace-nowrap">RETURNS & REFUNDS</p>
+                    <p class="leading-[19px] whitespace-nowrap">SUSTAINABILITY</p>
+                </div>
+            </div>
+            <!-- HELP Column -->
+            <div class="flex flex-col gap-8 items-start">
+                <div class="font-bold leading-[19px] text-[14px] text-brandDark">
+                    <p class="leading-[19px] whitespace-nowrap">HELP</p>
+                </div>
+                <div class="flex flex-col font-normal gap-2 items-start leading-[19px] text-[14px] text-brandDark">
+                    <p class="leading-[19px] whitespace-nowrap">HELP CENTER</p>
+                    <p class="leading-[19px] whitespace-nowrap">CONNECT VIA WHATSAPP</p>
+                    <p class="leading-[19px] whitespace-nowrap">SITEMAP</p>
+                    <p class="leading-[19px] whitespace-nowrap">STORE LOCATOR</p>
+                    <p class="leading-[19px] whitespace-nowrap">H&M HOME FURNITURE & LIGHTING</p>
+                    <p class="leading-[19px] whitespace-nowrap">MEMBERSHIP</p>
+                    <p class="leading-[19px] whitespace-nowrap">GIFT CARDS</p>
+                </div>
+            </div>
+            <!-- Newsletter Signup Column -->
+            <div class="flex flex-col gap-6 sm:gap-8 md:gap-12  items-start flex-1 min-w-0 w-full">
+                <div class="font-normal  text-[14px] text-brandDark w-full">
+                    <p class="leading-[19px]">Become a member today and get exclusive benefits!</p>
+                </div>
+                <div class="border border-[#e4e4e4] flex items-center pl-3 sm:pl-4 pr-0 py-0 w-full min-w-0">
+                    <input type="email" placeholder="Enter your email address" class="flex-1 min-w-0 font-normal h-[17px] leading-normal text-[#757575] text-[12px] sm:text-[14px] bg-transparent border-0 outline-0 focus:outline-0 placeholder:text-[#757575] px-0 py-0">
+                    <button type="button" class="bg-[#222222] transition-colors font-semibold leading-[24px] text-[12px] sm:text-[14px] text-center text-white uppercase whitespace-nowrap px-3 sm:px-4 py-2 shrink-0">
+                        Sign up
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom Section -->
+        <div class="flex flex-col gap-6 items-start w-full mt-8">
+            <div class="flex flex-col font-normal gap-2 items-start leading-[19px] text-[14px] text-black w-full">
+                <p class="leading-[19px] underline">CUSTOMER SERVICE</p>
+                <p class="leading-[18.2px] h-[17px]">We are open Saturday to Thursday 9 am to 10 pm & Friday 1 pm to 10 pm (GMT+3).</p>
+            </div>
+            <div class="h-10 w-[58.53px] relative overflow-hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" width="59" height="40" viewBox="0 0 59 40" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M58.3271 2.37545C56.4774 10.1417 51.7521 34.5875 51.0283 38.3516C50.8181 39.4403 49.6489 38.979 49.3435 38.5531C47.9871 36.6574 46.459 36.6278 46.6304 35.3669C47.4806 29.0911 50.5414 13.3459 51.3392 9.63528C47.2686 18.0644 43.0503 28.6009 40.8845 34.5753C40.4244 35.8438 39.5884 35.7508 39.0674 34.8226C38.3348 33.5187 36.9133 32.8531 36.6786 31.3124C35.9343 26.4131 37.5284 17.0756 37.7507 11.1678C35.5357 17.6208 31.8164 30.1502 30.1875 35.8107C29.5141 38.1529 27.2783 37.7707 27.8725 35.4879C30.3483 25.988 35.6798 9.1867 37.989 3.14434C38.5315 1.72502 39.9525 1.77369 41.1328 1.18571C43.2575 0.127312 44.3123 0.268054 44.3352 1.33724C44.3652 2.72855 44.1614 4.57307 44.0161 5.91249C43.2275 13.1783 41.9075 19.1162 41.8074 26.5775C45.2799 17.4916 48.1934 11.1772 51.9422 3.39827C53.1339 0.923528 53.8929 1.38385 54.8708 0.943956C58.6824 -0.770152 58.8252 0.282747 58.3271 2.37545ZM23.5488 1.20225C24.8297 0.980698 26.9123 -0.15692 27.6323 0.018257C28.3065 0.182183 28.2515 0.985976 27.8395 2.08363C26.6236 5.32222 24.9375 9.57743 23.0094 14.5944C24.2216 14.4543 24.879 14.4073 24.879 14.4073C26.619 14.1901 26.9431 15.0692 26.4531 16.0052C26.0627 16.7514 25.5928 16.2538 23.9644 18.707C23.0471 20.0891 21.5492 20.4542 20.7173 20.6386C18.713 26.0008 16.5656 31.9823 14.4787 38.3575C14.175 39.2857 13.2878 39.0823 13.0212 38.7051C12.041 37.3218 11.3183 37.2762 10.5586 36.1574C10.4672 35.9763 10.2884 35.7299 10.396 35.2859C10.9544 32.9785 12.438 28.237 14.6943 21.9947C11.8519 22.6174 8.77666 23.2866 7.5071 23.5848C5.98354 27.6548 4.49765 31.7375 3.08986 35.7705C2.2164 38.2724 -0.0566899 37.7887 0.740956 35.4241C2.01165 31.6574 3.41423 27.7454 4.82066 23.9518C3.24625 23.7818 2.71351 22.658 1.83346 21.7192C1.49365 21.3565 0.752986 21.4075 0.390028 20.8989C-0.262571 19.9853 -0.197425 19.5797 1.30934 19.1403C3.27523 18.5665 5.25243 18.0331 7.2397 17.5405C9.78627 10.8985 12.0875 5.20077 13.3145 2.16032C14.2601 -0.182404 16.6977 0.0357056 15.7718 2.34675C13.8901 7.04367 11.9607 11.9231 10.0562 16.871C12.4046 16.3364 14.7664 15.8632 17.139 15.4522C18.8784 10.9391 20.7052 6.46114 22.6186 2.02073C22.7525 1.71079 23.1423 1.2725 23.5488 1.20225ZM22.8333 22.9526C24.262 21.2389 27.5769 22.76 25.9001 25.3979C25.4961 26.0334 25.024 26.6336 24.5314 27.242C24.6947 27.7668 24.871 28.3234 25.0473 28.8705C25.1961 28.7246 25.3485 28.5823 25.5043 28.4442C26.5494 27.5289 27.5472 28.4367 26.5142 29.9842C26.2774 30.3411 26.0277 30.6891 25.7656 31.0275C25.8963 31.404 26.0127 31.7275 26.1054 31.9676C26.6394 33.3521 25.2367 33.699 24.7843 32.5524C24.745 32.4523 24.7037 32.3448 24.6613 32.2332C23.8087 32.9967 22.8227 33.4771 21.7687 33.1461C20.035 32.601 19.5939 30.1343 21.2126 28.2336C21.862 27.4711 22.3508 26.9421 22.7591 26.5195C22.659 26.1918 22.563 25.8629 22.4712 25.5327C22.261 24.7631 22.0712 23.8663 22.8333 22.9526ZM23.4212 28.6285C23.2746 28.8188 23.1286 29.0119 22.9856 29.2102C22.133 30.3933 22.6379 30.8144 23.2713 30.423C23.4716 30.2992 23.6709 30.1486 23.8674 29.9831C23.7161 29.5325 23.5673 29.0808 23.4212 28.6285ZM24.4057 24.8138C25.4612 23.6094 23.3745 23.1052 23.855 24.9475C23.8818 25.0515 23.9153 25.1736 23.953 25.308C24.0996 25.1543 24.2481 24.9934 24.4057 24.8138Z" fill="#333333"/>
+                  </svg>
+            </div>
+            <div class="flex gap-4 items-start leading-[19px] text-[14px] text-black">
+                <div class="font-semibold h-[17px] w-[83.29px]">
+                    <p class="leading-[18.48px]">Kuwait (KW)</p>
+                </div>
+                <div class="font-normal">
+                    <p class="leading-[19px] underline whitespace-nowrap">CHANGE COUNTRY</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
